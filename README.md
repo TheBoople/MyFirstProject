@@ -15,3 +15,7 @@ This program takes 3 inputs (Item, Price, Quantity) and stores the data into a .
 
 ## Author
 Boople
+
+
+# Collaboration Acknowledgement
+This project was reviewed and edited by elinmedina on GitHub.
